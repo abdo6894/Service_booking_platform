@@ -1,0 +1,11 @@
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\ServiceBookingPlatform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\ServiceBookingPlatform.Domain.AssemblyInfoInputs.cache
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\ServiceBookingPlatform.Domain.AssemblyInfo.cs
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\ServiceBookingPlatform.Domain.csproj.CoreCompileInputs.cache
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\bin\Debug\net10.0\ServiceBookingPlatform.Domain.deps.json
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\bin\Debug\net10.0\ServiceBookingPlatform.Domain.dll
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\bin\Debug\net10.0\ServiceBookingPlatform.Domain.pdb
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\ServiceBookingPlatform.Domain.dll
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\refint\ServiceBookingPlatform.Domain.dll
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\ServiceBookingPlatform.Domain.pdb
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\ref\ServiceBookingPlatform.Domain.dll

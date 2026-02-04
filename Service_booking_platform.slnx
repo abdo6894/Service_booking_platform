@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="ServiceBookingPlatform.Application/ServiceBookingPlatform.Application.csproj" Id="c1542dd6-e0e6-40a2-ae11-c02818e618d7" />
+    <Project Path="ServiceBookingPlatform.Domain/ServiceBookingPlatform.Domain.csproj" Id="71ff97d6-b5ba-45ef-ab9e-f97eca7ca17a" />
+    <Project Path="ServiceBookingPlatform.Infrastructure/ServiceBookingPlatform.Infrastructure.csproj" Id="167aaa33-281c-4083-aeaf-dca1ee3b2f92" />
+    <Project Path="ServiceBookingPlatform.WebApi/ServiceBookingPlatform.WebApi.csproj" Id="40163ba2-8ad5-44b1-bbd7-adeb849ee275" />
+  </Folder>
+  <Folder Name="/Tests/" />
+</Solution>
