@@ -13,3 +13,4 @@ D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Application
 D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Application\obj\Debug\net10.0\refint\ServiceBookingPlatform.Application.dll
 D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Application\obj\Debug\net10.0\ServiceBookingPlatform.Application.pdb
 D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Application\obj\Debug\net10.0\ref\ServiceBookingPlatform.Application.dll
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Application\obj\Debug\net10.0\ServiceBookingPlatform.Application.sourcelink.json

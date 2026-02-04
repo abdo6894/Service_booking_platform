@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ServiceBookingPlatform.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+daa21718ead27c0add0851f8ba12e36573969c93")]
 [assembly: System.Reflection.AssemblyProductAttribute("ServiceBookingPlatform.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ServiceBookingPlatform.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

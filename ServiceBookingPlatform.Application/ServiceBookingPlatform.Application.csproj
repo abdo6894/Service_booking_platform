@@ -11,6 +11,7 @@
 		<PackageReference Include="FluentValidation" Version="12.1.1" />
 		<PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
 		<PackageReference Include="MediatR" Version="14.0.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Http.Features" Version="5.0.17" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -18,10 +19,22 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Folder Include="Features\" />
-		<Folder Include="Common\" />
-		<Folder Include="Interfaces\" />
-		<Folder Include="Services\" />
+		<Folder Include="Features\UseCases\Address\Commands\" />
+		<Folder Include="Features\UseCases\Address\Queries\" />
+		<Folder Include="Features\UseCases\Booking\Commands\" />
+		<Folder Include="Features\UseCases\Booking\Queries\" />
+		<Folder Include="Features\UseCases\Category\Commands\" />
+		<Folder Include="Features\UseCases\Category\Queries\" />
+		<Folder Include="Features\UseCases\Notifcation\Commands\" />
+		<Folder Include="Features\UseCases\Notifcation\Queries\" />
+		<Folder Include="Features\UseCases\Payment\Commands\" />
+		<Folder Include="Features\UseCases\Payment\Queries\" />
+		<Folder Include="Features\UseCases\Review\Commands\" />
+		<Folder Include="Features\UseCases\Review\Queries\" />
+		<Folder Include="Features\UseCases\Service\Commands\" />
+		<Folder Include="Features\UseCases\Service\Queries\" />
+		<Folder Include="Features\UseCases\User\Commands\" />
+		<Folder Include="Features\UseCases\User\Queries\" />
 	</ItemGroup>
 
 </Project>

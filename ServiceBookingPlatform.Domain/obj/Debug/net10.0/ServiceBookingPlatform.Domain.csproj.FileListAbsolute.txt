@@ -9,3 +9,4 @@ D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\
 D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\refint\ServiceBookingPlatform.Domain.dll
 D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\ServiceBookingPlatform.Domain.pdb
 D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\ref\ServiceBookingPlatform.Domain.dll
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.Domain\obj\Debug\net10.0\ServiceBookingPlatform.Domain.sourcelink.json

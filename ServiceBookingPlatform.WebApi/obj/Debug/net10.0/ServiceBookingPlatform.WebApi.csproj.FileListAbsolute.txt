@@ -183,3 +183,4 @@ D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.WebApi\bin\
 D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.WebApi\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.WebApi\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.WebApi\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\MyProjects\WepAPI\Service_booking_platform\ServiceBookingPlatform.WebApi\obj\Debug\net10.0\ServiceBookingPlatform.WebApi.sourcelink.json
