@@ -1,8 +1,5 @@
 ﻿using AutoMapper;
 using ServiceBookingPlatform.Application.Features.UseCases.User.DTOs;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace ServiceBookingPlatform.Application.Features.UseCases.User.Mapper
 {
@@ -10,7 +7,7 @@ namespace ServiceBookingPlatform.Application.Features.UseCases.User.Mapper
     {
         public UserProfile()
         {
-    
+
             CreateMap<UserDto, Domain.Entities.User>().ReverseMap();
 
             CreateMap<CreateUserDto, Domain.Entities.User>().ReverseMap();

@@ -20,14 +20,16 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\ServiceBookingPlatform.Application\ServiceBookingPlatform.Application.csproj" />
     <ProjectReference Include="..\ServiceBookingPlatform.Domain\ServiceBookingPlatform.Domain.csproj" />
   </ItemGroup>
 
   <ItemGroup>
     <Folder Include="ExternalServices\" />
     <Folder Include="Identity\" />
-    <Folder Include="Caching\" />
+    <Folder Include="Services\Caching\" />
     <Folder Include="Logging\" />
+    <Folder Include="Services\" />
   </ItemGroup>
 
 </Project>

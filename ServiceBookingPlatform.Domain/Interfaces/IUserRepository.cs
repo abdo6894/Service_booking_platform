@@ -6,7 +6,7 @@ namespace ServiceBookingPlatform.Domain.Interfaces
     {
         Task<User?> GetByEmailAsync(string email);
         Task<User?> GetByPhoneAsync(string phone);
-        Task<IEnumerable<User>> GetServiceProvidersAsync(int? categoryId = null);
+ 
 
     }
 }

@@ -1,10 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
 namespace ServiceBookingPlatform.Application.Features.UseCases.Service.DTOs
-{   
-
+{
     public class ServiceDto
     {
         public int Id { get; set; }

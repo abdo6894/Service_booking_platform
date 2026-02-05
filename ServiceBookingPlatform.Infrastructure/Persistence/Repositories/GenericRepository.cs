@@ -154,6 +154,25 @@ namespace ServiceBookingPlatform.Infrastructure.Persistence.Repositories
             }
         }
 
+        public async Task<(List<T> Items, int TotalCount)> GetPagedAsync(
+         int pageNumber,
+         int pageSize,
+         Expression<Func<T, bool>>? filter = null
+        )
+        {
+            var query = _dbSet.AsQueryable();
 
+            if (filter != null)
+                query = query.Where(filter);
+
+            var totalCount = await query.CountAsync();
+
+            var items = await query
+                .Skip((pageNumber - 1) * pageSize)
+                .Take(pageSize)
+                .ToListAsync();
+
+            return (items, totalCount);
+        }
     }
 }

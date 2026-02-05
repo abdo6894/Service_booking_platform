@@ -1,12 +1,71 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\MyProjects\\WepAPI\\Service_booking_platform\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{167AAA33-281C-4083-AEAF-DCA1EE3B2F92}|ServiceBookingPlatform.Infrastructure\\ServiceBookingPlatform.Infrastructure.csproj|d:\\myprojects\\wepapi\\service_booking_platform\\servicebookingplatform.infrastructure\\services\\caching\\cacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{167AAA33-281C-4083-AEAF-DCA1EE3B2F92}|ServiceBookingPlatform.Infrastructure\\ServiceBookingPlatform.Infrastructure.csproj|solutionrelative:servicebookingplatform.infrastructure\\services\\caching\\cacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1542DD6-E0E6-40A2-AE11-C02818E618D7}|ServiceBookingPlatform.Application\\ServiceBookingPlatform.Application.csproj|d:\\myprojects\\wepapi\\service_booking_platform\\servicebookingplatform.application\\common\\behaviors\\cachingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1542DD6-E0E6-40A2-AE11-C02818E618D7}|ServiceBookingPlatform.Application\\ServiceBookingPlatform.Application.csproj|solutionrelative:servicebookingplatform.application\\common\\behaviors\\cachingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{167AAA33-281C-4083-AEAF-DCA1EE3B2F92}|ServiceBookingPlatform.Infrastructure\\ServiceBookingPlatform.Infrastructure.csproj|d:\\myprojects\\wepapi\\service_booking_platform\\servicebookingplatform.infrastructure\\services\\caching\\rediscacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{167AAA33-281C-4083-AEAF-DCA1EE3B2F92}|ServiceBookingPlatform.Infrastructure\\ServiceBookingPlatform.Infrastructure.csproj|solutionrelative:servicebookingplatform.infrastructure\\services\\caching\\rediscacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RedisCacheService.cs",
+              "DocumentMoniker": "D:\\MyProjects\\WepAPI\\Service_booking_platform\\ServiceBookingPlatform.Infrastructure\\Services\\Caching\\RedisCacheService.cs",
+              "RelativeDocumentMoniker": "ServiceBookingPlatform.Infrastructure\\Services\\Caching\\RedisCacheService.cs",
+              "ToolTip": "D:\\MyProjects\\WepAPI\\Service_booking_platform\\ServiceBookingPlatform.Infrastructure\\Services\\Caching\\RedisCacheService.cs",
+              "RelativeToolTip": "ServiceBookingPlatform.Infrastructure\\Services\\Caching\\RedisCacheService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T05:16:23.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CacheService.cs",
+              "DocumentMoniker": "D:\\MyProjects\\WepAPI\\Service_booking_platform\\ServiceBookingPlatform.Infrastructure\\Services\\Caching\\CacheService.cs",
+              "RelativeDocumentMoniker": "ServiceBookingPlatform.Infrastructure\\Services\\Caching\\CacheService.cs",
+              "ToolTip": "D:\\MyProjects\\WepAPI\\Service_booking_platform\\ServiceBookingPlatform.Infrastructure\\Services\\Caching\\CacheService.cs",
+              "RelativeToolTip": "ServiceBookingPlatform.Infrastructure\\Services\\Caching\\CacheService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T05:14:13.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CachingBehavior.cs",
+              "DocumentMoniker": "D:\\MyProjects\\WepAPI\\Service_booking_platform\\ServiceBookingPlatform.Application\\Common\\Behaviors\\CachingBehavior.cs",
+              "RelativeDocumentMoniker": "ServiceBookingPlatform.Application\\Common\\Behaviors\\CachingBehavior.cs",
+              "ToolTip": "D:\\MyProjects\\WepAPI\\Service_booking_platform\\ServiceBookingPlatform.Application\\Common\\Behaviors\\CachingBehavior.cs",
+              "RelativeToolTip": "ServiceBookingPlatform.Application\\Common\\Behaviors\\CachingBehavior.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T05:14:03.469Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

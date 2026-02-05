@@ -1,4 +1,3 @@
-﻿// 2. AddressDto.cs (مشترك)
 namespace ServiceBookingPlatform.Application.Features.UseCases.Address.Dtos
 {
     public class AddressDto
@@ -9,7 +8,7 @@ namespace ServiceBookingPlatform.Application.Features.UseCases.Address.Dtos
         public string Country { get; set; }
         public string? ZipCode { get; set; }
         public bool IsPrimary { get; set; }
-        public string? Label { get; set; }
+        public int UserId { get; set; }
+        public DateTime CreatedAt { get; set; }
     }
-
 }

@@ -7,11 +7,21 @@
 	</PropertyGroup>
 
 	<ItemGroup>
+	  <Compile Remove="Features\UseCases\Notifcation\**" />
+	  <Compile Remove="Features\UseCases\User\Commands\Update\**" />
+	  <EmbeddedResource Remove="Features\UseCases\Notifcation\**" />
+	  <EmbeddedResource Remove="Features\UseCases\User\Commands\Update\**" />
+	  <None Remove="Features\UseCases\Notifcation\**" />
+	  <None Remove="Features\UseCases\User\Commands\Update\**" />
+	</ItemGroup>
+
+	<ItemGroup>
 		<PackageReference Include="AutoMapper" Version="16.0.0" />
 		<PackageReference Include="FluentValidation" Version="12.1.1" />
 		<PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
 		<PackageReference Include="MediatR" Version="14.0.0" />
 		<PackageReference Include="Microsoft.AspNetCore.Http.Features" Version="5.0.17" />
+		<PackageReference Include="Microsoft.Extensions.Identity.Core" Version="10.0.2" />
 	</ItemGroup>
 
 	<ItemGroup>
@@ -19,22 +29,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Folder Include="Features\UseCases\Address\Commands\" />
-		<Folder Include="Features\UseCases\Address\Queries\" />
-		<Folder Include="Features\UseCases\Booking\Commands\" />
-		<Folder Include="Features\UseCases\Booking\Queries\" />
-		<Folder Include="Features\UseCases\Category\Commands\" />
-		<Folder Include="Features\UseCases\Category\Queries\" />
-		<Folder Include="Features\UseCases\Notifcation\Commands\" />
-		<Folder Include="Features\UseCases\Notifcation\Queries\" />
-		<Folder Include="Features\UseCases\Payment\Commands\" />
-		<Folder Include="Features\UseCases\Payment\Queries\" />
-		<Folder Include="Features\UseCases\Review\Commands\" />
-		<Folder Include="Features\UseCases\Review\Queries\" />
-		<Folder Include="Features\UseCases\Service\Commands\" />
-		<Folder Include="Features\UseCases\Service\Queries\" />
-		<Folder Include="Features\UseCases\User\Commands\" />
-		<Folder Include="Features\UseCases\User\Queries\" />
+	  <Folder Include="Common\Interfaces\" />
 	</ItemGroup>
 
 </Project>

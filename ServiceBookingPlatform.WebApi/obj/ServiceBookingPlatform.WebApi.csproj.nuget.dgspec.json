@@ -74,6 +74,10 @@
             "Microsoft.AspNetCore.Http.Features": {
               "target": "Package",
               "version": "[5.0.17, )"
+            },
+            "Microsoft.Extensions.Identity.Core": {
+              "target": "Package",
+              "version": "[10.0.2, )"
             }
           },
           "imports": [
@@ -739,6 +743,9 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
+              "D:\\MyProjects\\WepAPI\\Service_booking_platform\\ServiceBookingPlatform.Application\\ServiceBookingPlatform.Application.csproj": {
+                "projectPath": "D:\\MyProjects\\WepAPI\\Service_booking_platform\\ServiceBookingPlatform.Application\\ServiceBookingPlatform.Application.csproj"
+              },
               "D:\\MyProjects\\WepAPI\\Service_booking_platform\\ServiceBookingPlatform.Domain\\ServiceBookingPlatform.Domain.csproj": {
                 "projectPath": "D:\\MyProjects\\WepAPI\\Service_booking_platform\\ServiceBookingPlatform.Domain\\ServiceBookingPlatform.Domain.csproj"
               }
